@@ -1,4 +1,10 @@
-# Tauinger-de Tap
+# tauinger-de/tap
+
+Homebrew formulae by Thomas Auinger.
+
+| Formula | Description |
+| ------- | ----------- |
+| [`sesi`](https://github.com/tauinger-de/sesi) | Terminal picker for resuming Claude Code sessions |
 
 ## How do I install packages?
 
