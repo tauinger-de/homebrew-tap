@@ -1,8 +1,8 @@
 class Sesi < Formula
   desc "Terminal picker for resuming Claude Code sessions"
   homepage "https://github.com/tauinger-de/sesi"
-  url "https://github.com/tauinger-de/sesi/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "cf8f2185b49b06ad023bcbf8cd8b8c967e81f00314964f985006aae643cbaa86"
+  url "https://github.com/tauinger-de/sesi/archive/refs/tags/v1.1.0.tar.gz"
+  sha256 "889184b68786c993a1ccfe5a48c8e6bf9fcf5ebd5c759fe38495e95a96534236"
   license "MIT"
 
   depends_on "go" => :build
